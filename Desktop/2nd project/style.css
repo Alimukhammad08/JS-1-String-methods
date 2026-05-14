@@ -1,0 +1,222 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+header {
+  max-width: 1200px;
+  height: 700px;
+  margin: auto;
+}
+header .head1 {
+  width: 1200px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header .head1 .t1 {
+  width: 231px;
+  height: 22px;
+  color: #7b7b7b;
+  font-weight: 500;
+  font-size: 16px;
+  display: flex;
+  gap: 6px;
+}
+header .head1 .phone {
+  font-weight: 500;
+  font-size: 15px;
+  width: 202px;
+  height: 31px;
+}
+header .head1 .but1 {
+  width: 195px;
+  height: 36px;
+  font-weight: 400;
+  font-size: 14px;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(#3BB96D, #279A59);
+}
+header nav {
+  width: 1195px;
+  height: 38px;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header nav .t2 {
+  width: 954px;
+  height: 25px;
+  font-size: 18px;
+  font-weight: 400;
+  color: #7b7b7b;
+  display: flex;
+  justify-content: space-between;
+}
+header nav .img1 {
+  width: 145px;
+  height: 38px;
+}
+header .gov {
+  width: 1190px;
+  height: 17px;
+  display: flex;
+  margin: auto;
+  margin-top: 27px;
+  font-size: 15px;
+  font-weight: 500;
+  gap: 8px;
+}
+header .head2 {
+  max-width: 1200px;
+  height: 500px;
+  margin: auto;
+  margin-top: 50px;
+}
+header .head2 .baza {
+  width: 1200px;
+  height: 373px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+header .head2 .cr {
+  width: 587px;
+  height: 373px;
+  display: flex;
+  align-items: center;
+  color: white;
+  margin-top: 50px;
+  border-radius: 5px;
+}
+header .head2 .cr .ova {
+  width: 330px;
+  height: 350px;
+  padding-left: 20px;
+}
+header .head2 .cr .ova h2 {
+  font-size: 28px;
+  font-weight: 700;
+}
+header .head2 .cr .ova p {
+  font-size: 17px;
+  font-weight: 400;
+}
+header .head2 .cr .ova h3 {
+  font-size: 18px;
+  font-weight: 700;
+}
+header .head2 .cr .heisen {
+  width: 310px;
+  height: 255px;
+  padding-top: 45px;
+}
+header .head2 .cr {
+  background-color: #37B369;
+}
+header .head2 .cr .buts {
+  width: 170px;
+  height: 38px;
+  color: #37b36d;
+  background-color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 700;
+}
+header .head2 .cr2 {
+  width: 587px;
+  height: 373px;
+  display: flex;
+  align-items: center;
+  color: white;
+  margin-top: 50px;
+  border-radius: 5px;
+}
+header .head2 .cr2 .ova {
+  width: 330px;
+  height: 350px;
+  padding-left: 20px;
+}
+header .head2 .cr2 .ova h2 {
+  font-size: 28px;
+  font-weight: 700;
+}
+header .head2 .cr2 .ova p {
+  font-size: 17px;
+  font-weight: 400;
+}
+header .head2 .cr2 .ova h3 {
+  font-size: 18px;
+  font-weight: 700;
+}
+header .head2 .cr2 .heisen {
+  width: 310px;
+  height: 255px;
+  padding-top: 45px;
+}
+header .head2 .cr2 {
+  background-color: #27C7D9;
+}
+header .head2 .cr2 .buts {
+  width: 170px;
+  height: 38px;
+  color: #37b36d;
+  background-color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+section {
+  max-width: 1200px;
+  height: 500px;
+  margin: auto;
+  margin-top: 165px;
+}
+section h1 {
+  font-size: 43px;
+  font-weight: 700;
+}
+section .osnova {
+  width: 1200px;
+  height: 270px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 120px;
+}
+section .mini {
+  width: 365px;
+  height: 260px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 5px gray;
+  background-color: white;
+}
+section .mini .cd {
+  width: 318px;
+  height: 181px;
+  margin: auto;
+  margin-top: 35px;
+  align-items: center;
+}
+section .mini .cd .cd p {
+  font-size: 18px;
+  font-weight: 500;
+}
+section .mini .ura {
+  width: 80px;
+  height: 80px;
+}
+section .mini .trt {
+  width: 317px;
+  height: 81px;
+  margin-top: 30px;
+}/*# sourceMappingURL=style.css.map */
